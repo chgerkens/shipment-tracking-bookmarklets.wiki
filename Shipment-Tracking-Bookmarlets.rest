@@ -1,0 +1,7 @@
+**Install**: Track the Shipment Tracking link to your Web Browser Bookmarks
+
+Use: 
+1. Select tracking number in website 
+2. Click on bookmarked tracking link 
+
+[[DPD Tracking|javascript:(function(){s=document.selection?document.selection.createRange().text:window.getSelection?window.getSelection().toString():document.getSelection?document.getSelection():%27%27;if(s==%27%27){s=prompt(%27You did not select any text to search for. Enter the text to search for :%27,%27%27);}if(s){window.open(%27https://tracking.dpd.de/parcelstatus?locale=de_DE&query=%27+s,  %27_blank%27)};})()]]
